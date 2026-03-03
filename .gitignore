@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+venv_pru/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local
+*.db
+callcenter.db
+
+# Credenciales y archivos sensibles (CRÍTICO)
+serviceAccountKey.json
+.env
+
+# Archivos de build y distribución
+build/
+dist/
+*.spec
+
+# IDEs
+.vscode/
+.idea/

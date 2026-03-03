@@ -1,0 +1,9 @@
+1-- condicionar las entradas
+verde si fue a las 9:30
+amarillo si esta vino tanto minutos tarde
+rojo si no vino
+
+2-- que se puedan hacer modificaciones en el usuario de admin
+
+3-- que se pueda descarga en formato basico el tema de las condiciones (pdf y xlsx)
+4-- diseño de interfaz de empleado y admin mejorar solo en colores al igual que la interfaz de login 
